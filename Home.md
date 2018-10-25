@@ -13,7 +13,7 @@
 * span class="variant-sku"
 
 **Tasks**
-Alice: Proceed with initial scrape
-Sarah: Write first draft of project summary
-Alice: Review first draft of project summary
-Sarah: Research using python to query wikidata
+* Alice: Proceed with initial scrape
+* Sarah: Write first draft of project summary
+* Alice: Review first draft of project summary
+* Sarah: Research using python to query wikidata
