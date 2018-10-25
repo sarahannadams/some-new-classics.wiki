@@ -10,8 +10,8 @@
 * h1 class="subtitle"
 * h2 class="combined-authors"
 * div class="description additional"
-* span class="variant-sku"
- <br>
+* span class="variant-sku" <br>
+
 **Tasks**
 * Alice: Proceed with initial scrape
 * Sarah: Write first draft of project summary
