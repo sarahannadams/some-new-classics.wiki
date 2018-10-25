@@ -11,3 +11,9 @@
 * h2 class="combined-authors"
 * div class="description additional"
 * span class="variant-sku"
+
+**Tasks**
+Alice: Proceed with initial scrape
+Sarah: Write first draft of project summary
+Alice: Review first draft of project summary
+Sarah: Research using python to query wikidata
