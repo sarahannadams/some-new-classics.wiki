@@ -16,4 +16,4 @@
 * Alice: Proceed with initial scrape
 * Sarah: Write first draft of project summary
 * Alice: Review first draft of project summary
-* Sarah: Research using python to query wikidata
+* Sarah: Research using python to [query wikidata](https://janakiev.com/blog/wikidata-mayors/)
