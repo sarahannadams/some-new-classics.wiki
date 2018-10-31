@@ -18,4 +18,4 @@ Place of Death
 Country of Citizenship
 
 **regex**
-
+[A-Z][a-z]+ [0-9]+[,] [0-9]+
