@@ -11,6 +11,9 @@
 * h2 class="combined-authors"
 * div class="description additional"
 * span class="variant-sku" <br>
+5] Utilize OpenRefine to retrieve wikidata IDs for authors
+6] Create preliminary SPARQL query to utilize in python script
+7] Once 2nd scrape is complete and written to CSV, target translation information
 
 **Info We Want to Know About Authors**
 Place of Birth
