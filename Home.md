@@ -15,6 +15,8 @@
 6] Create preliminary SPARQL query to utilize in python script
 7] Once 2nd scrape is complete and written to CSV, target translation information
 
+**# of Books** = 515
+
 **Info We Want to Know About Authors**
 Place of Birth
 Place of Death
